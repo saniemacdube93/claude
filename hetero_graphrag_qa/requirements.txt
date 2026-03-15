@@ -1,0 +1,71 @@
+# HeteroGraphRAG: QA over Heterogeneous Knowledge Sources
+# Python >= 3.10 required
+# Install: pip install -r requirements.txt
+
+# ── Core PyTorch (Apple MPS supported from 2.1+) ──────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# ── PyTorch Geometric (Heterogeneous GNN / HGT) ───────────────────────────────
+torch-geometric>=2.4.0
+# Note: torch-scatter and torch-sparse install via:
+#   pip install torch-scatter torch-sparse -f https://data.pyg.org/whl/torch-2.1.0+cpu.html
+# On Apple Silicon use the cpu wheel (MPS is used at runtime via PyG)
+
+# ── Embeddings & Transformers ─────────────────────────────────────────────────
+sentence-transformers>=2.6.0
+transformers>=4.38.0
+tokenizers>=0.15.0
+
+# ── Vector Search (CPU-only; MPS not supported by FAISS) ─────────────────────
+faiss-cpu>=1.7.4
+
+# ── KG & Graph ────────────────────────────────────────────────────────────────
+networkx>=3.2
+
+# ── Data & Datasets ───────────────────────────────────────────────────────────
+datasets>=2.18.0
+huggingface-hub>=0.22.0
+pandas>=2.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+requests>=2.31.0
+
+# ── NLP Utilities ────────────────────────────────────────────────────────────
+spacy>=3.7.0
+# After install run: python -m spacy download en_core_web_sm
+nltk>=3.8.1
+rank-bm25>=0.2.2
+
+# ── LLM (Local via Ollama) ───────────────────────────────────────────────────
+ollama>=0.2.0
+
+# ── Evaluation Metrics ───────────────────────────────────────────────────────
+rouge-score>=0.1.2
+nltk>=3.8.1
+sacrebleu>=2.3.1
+
+# ── Config & Utilities ───────────────────────────────────────────────────────
+pydantic>=2.5.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.1
+tqdm>=4.66.0
+rich>=13.7.0
+click>=8.1.7
+loguru>=0.7.2
+
+# ── Visualization ─────────────────────────────────────────────────────────────
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.19.0
+networkx>=3.2            # also used for graph viz
+pyvis>=0.3.2             # interactive graph visualizations
+tabulate>=0.9.0          # LaTeX table generation
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
